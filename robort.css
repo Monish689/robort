@@ -1,0 +1,117 @@
+body {
+  background-image: url('robort.jpg'); /* Space background */
+  background-size: cover;
+  background-position: center;
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.robot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: dance 2s infinite ease-in-out;
+}
+
+.head {
+  width: 120px;
+  height: 100px;
+  background: #bbcc7e;
+  border-radius: 15px;
+  position: relative;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px;
+  box-shadow: 0 0 20px cyan;
+}
+
+.eye {
+  width: 20px;
+  height: 20px;
+  background: rgb(175, 82, 82);
+  border-radius: 50%;
+  position: relative;
+  box-shadow: 0 0 5px black inset;
+}
+
+.eye::after {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: black;
+  border-radius: 50%;
+  position: absolute;
+  top: 5px;
+  left: 5px;
+}
+
+.mouth {
+  width: 50px;
+  height: 10px;
+  background: rgb(108, 194, 28);
+  position: absolute;
+  bottom: 10px;
+  border-radius: 5px;
+}
+
+.body {
+  width: 100px;
+  height: 150px;
+  background: #2c8934;
+  position: relative;
+  border-radius: 10px;
+  box-shadow: 0 0 20px lime;
+}
+
+.arm {
+  width: 20px;
+  height: 100px;
+  background: #777;
+  position: absolute;
+  top: 10px;
+  transform-origin: top center;
+}
+
+.left-arm {
+  left: -25px;
+  animation: rotateArm 2s linear infinite;
+}
+
+.right-arm {
+  right: -25px;
+  animation: rotateArm 2s linear infinite reverse;
+}
+
+.legs {
+  position: absolute;
+  bottom: -50px;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.leg {
+  width: 20px;
+  height: 50px;
+  background: #289d80;
+  border-radius: 5px;
+}
+
+/* Animations */
+@keyframes dance {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(3deg); }
+}
+
+@keyframes rotateArm {
+  50% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+audio{
+  margin:200px;
+  padding: 20px;
+}
